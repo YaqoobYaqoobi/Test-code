@@ -1,0 +1,55 @@
+
+body{
+    width: 1200px;
+    margin: 5% 45%  ;
+}
+.contanter{
+    box-sizing: border-box;
+    background-color: antiquewhite;
+    border-radius: 20px;
+    max-width: 350px;
+    min-width: 200px;
+    padding: 1.2rem 2.5rem ;
+    transition: 0.5s;
+}
+.contanter:hover{
+    transform: scale(1.05);
+    box-shadow: 3px 3px 10px rgba(0, 0,0, 0.3);
+}
+.herder_card span ~ h3{
+    font-size: 1.5rem;
+}
+.herder_card span:nth-child(1){
+    color: gray;
+} 
+.ul_card{
+
+direction: rtl;
+list-style: none;
+margin: 0;
+}
+.ul_card li::before{
+
+    margin:  0;
+    padding: 0.1rem;
+    border-radius: 50px;
+    content: "✔";
+    color: green;
+    background-color: rgb(203, 222, 203);
+
+}
+.contanter div:nth-child(3){
+    width: max-content;
+    height: max-content;
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.contanter a{
+    width: max-content;
+    border-radius: 10px;
+    background-color: rgb(62, 62, 62);
+    padding: 0.7rem 110px;
+    color: white;
+    text-decoration: none;
+}
